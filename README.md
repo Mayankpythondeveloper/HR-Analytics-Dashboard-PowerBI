@@ -1,4 +1,4 @@
-Yhis Project is an interactive HR Analytics Dashboard Built using PowerBI.
+This Project is an interactive HR Analytics Dashboard Built using PowerBI.
 This dashboard is designed with a storytelling approach, helping answer important business questions like:
 -Who is leaving the organization?
 -Which departments and roles have the highest attrition?
