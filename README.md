@@ -2,6 +2,12 @@
 
 An interactive HR Analytics Dashboard built using Power BI with a storytelling approach to analyze employee attrition, workforce trends, and key HR metrics.
 
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-005F73?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
+---
+
 ## 🎯 Project Overview
 This project helps organizations track, analyze, and understand employee turnover patterns. By evaluating key demographic and professional factors, it provides deep data-driven insights to help HR teams formulate better employee retention strategies.
 
@@ -23,9 +29,7 @@ This project helps organizations track, analyze, and understand employee turnove
 * **Organizational Breakdown:** Attrition trends across specific Job Roles and Departments.
 
 <p align="center">
-  <img src="<img width="900" height="737" alt="image" src="https://github.com/user-attachments/assets/9efa0fae-5c56-44cb-990c-dd1714ed58b6" />
-" height="737" alt="Screenshot 2026-07-21 143500" src="https://github.com/user-attachments/assets/3329026f-1e8c-4dd0-b1c0-053206a5d4b3" />
-" alt="Attrition Overview Page" width="100%">
+  <img src="URL_HERE_1" alt="Attrition Overview Page" width="100%">
 </p>
 
 ---
@@ -36,9 +40,10 @@ This project helps organizations track, analyze, and understand employee turnove
 * **Key Insights:** Highlighted findings regarding lack of promotions and stability of newly joined employees.
 
 <p align="center">
-  <img src="<img width="888" height="742" alt="Screenshot 2026-07-21 143609" src="https://github.com/user-attachments/assets/2fe0ff8d-a43e-4aa3-bbac-74adcd724b68" />
-" alt="Key Drivers Page" width="100%">
+  <img src="URL_HERE_2" alt="Key Drivers Page" width="100%">
 </p>
+
+*(Note: Apne upload kiye gaye screenshots ke links ko upar `URL_HERE_1` aur `URL_HERE_2` ki jagah paste kar sakte hain)*
 
 ---
 
@@ -53,3 +58,4 @@ This project helps organizations track, analyze, and understand employee turnove
 ## 🚀 How to Use
 1. Download the `HR Analytics Dashboards2.pbix` file from this repository.
 2. Open it using **Power BI Desktop** to explore the interactive filters, pages, and tooltips.
+3.
