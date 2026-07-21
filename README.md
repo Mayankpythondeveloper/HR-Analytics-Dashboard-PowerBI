@@ -2,10 +2,6 @@
 
 An interactive HR Analytics Dashboard built using Power BI with a storytelling approach to analyze employee attrition, workforce trends, and key HR metrics.
 
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-005F73?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
-
 ---
 
 ## 🎯 Project Overview
