@@ -29,7 +29,7 @@ This project helps organizations track, analyze, and understand employee turnove
 * **Organizational Breakdown:** Attrition trends across specific Job Roles and Departments.
 
 <p align="center">
-  <img src="URL_HERE_1" alt="Attrition Overview Page" width="100%">
+  <img src="https://github.com/Mayankpythondeveloper/HR-Analytics-Dashboard-PowerBI/blob/main/Screenshot%202026-07-21%20143500.png" alt="Attrition Overview Page" width="100%">
 </p>
 
 ---
