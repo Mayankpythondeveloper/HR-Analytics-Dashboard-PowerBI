@@ -23,7 +23,8 @@ This project helps organizations track, analyze, and understand employee turnove
 * **Organizational Breakdown:** Attrition trends across specific Job Roles and Departments.
 
 <p align="center">
-  <img src="<img width="900" height="737" alt="Screenshot 2026-07-21 143500" src="https://github.com/user-attachments/assets/3329026f-1e8c-4dd0-b1c0-053206a5d4b3" />
+  <img src="<img width="900" height="737" alt="image" src="https://github.com/user-attachments/assets/9efa0fae-5c56-44cb-990c-dd1714ed58b6" />
+" height="737" alt="Screenshot 2026-07-21 143500" src="https://github.com/user-attachments/assets/3329026f-1e8c-4dd0-b1c0-053206a5d4b3" />
 " alt="Attrition Overview Page" width="100%">
 </p>
 
