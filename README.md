@@ -40,17 +40,14 @@ This project helps organizations track, analyze, and understand employee turnove
 * **Key Insights:** Highlighted findings regarding lack of promotions and stability of newly joined employees.
 
 <p align="center">
-  <img src="URL_HERE_2" alt="Key Drivers Page" width="100%">
+  <img src="https://github.com/Mayankpythondeveloper/HR-Analytics-Dashboard-PowerBI/blob/main/Screenshot%202026-07-21%20143609.png" alt="Key Drivers Page" width="100%">
 </p>
-
-*(Note: Apne upload kiye gaye screenshots ke links ko upar `URL_HERE_1` aur `URL_HERE_2` ki jagah paste kar sakte hain)*
 
 ---
 
 ## 🛠️ Tools & Skills Demonstrated
 - **Power BI Desktop:** Dashboard designing, layout formatting, and theme alignment.
 - **Data Analysis Expressions (DAX):** Measures and calculated columns for advanced metrics.
-- **Data Modeling & Visualization:** Structuring relationships and selecting optimal charts for business storytelling.
 - **Business Intelligence:** Translating raw HR data into actionable business recommendations.
 
 ---
